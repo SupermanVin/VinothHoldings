@@ -1,0 +1,5 @@
+import Foundation
+
+protocol HTTPClient {
+    func get<T: Decodable>(_ url: URL) async throws -> T
+}

@@ -1,0 +1,37 @@
+{
+  "configurations" : [
+    {
+      "id" : "AC072EA5-D7D7-4D8C-8B54-B83B6F9D770A",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:VinothHoldingDemo.xcodeproj",
+      "identifier" : "307C92622E45137800D6AF02",
+      "name" : "VinothHoldingDemo"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:VinothHoldingDemo.xcodeproj",
+        "identifier" : "307EE8D52E466CF30065EC6A",
+        "name" : "VinothHoldingDemoTests"
+      }
+    },
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:VinothHoldingDemo.xcodeproj",
+        "identifier" : "307EE8E22E466D1E0065EC6A",
+        "name" : "VinothHoldingDemoTests1"
+      }
+    }
+  ],
+  "version" : 1
+}
