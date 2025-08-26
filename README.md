@@ -95,7 +95,8 @@ window.rootViewController = UINavigationController(rootViewController: rootVC)
 ---
 
 ## 📸 Screenshots
-![Holdings Screen](Docs/Screenshots/holdings.png)
+![Holdings Screen](https://raw.githubusercontent.com/SupermanVin/VinothHoldings/main/VinothHoldingDemo/Docs/Screenshots/holdings.png)
+
 
 ---
 
